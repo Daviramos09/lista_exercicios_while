@@ -2,14 +2,20 @@
 <script>
     /*
     PROBLEMA: VALIDAR SENHA
-    Faça um programa que receba uma senha formada de quatro números inteiros, verifique se a senha está correta e, caso não esteja, solicite novamente a senha. Se a senha entrada for a correta, deverá ser apresentada a mensagem “Senha Correta”, caso contrário, “Senha Incorreta”.
+    Faça um programa que receba uma senha formada de quatro números inteiros, 
+    verifique se a senha está correta e, caso não esteja, solicite novamente a senha. 
+    Se a senha entrada for a correta, deverá ser apresentada a mensagem “Senha Correta”, caso contrário, “Senha Incorreta”.
     */
 
     //ENTRADA
-
+    let senha = prompt(`informe sua senha`).toString()
+    
 
     //PROCESSAMENTO
-
+while (senha.length  < 4|| senha.length > 4 || senha.includes(",") || senha.includes(".") || isNaN.Number((senha))) {
+     alert(`informe uma senha valida`)
+     senha = prompt(`informe sua senha`).toString()
+}
 
     //SAÍDA
 

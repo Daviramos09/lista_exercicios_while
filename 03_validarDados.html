@@ -11,11 +11,34 @@
     */
 
     //ENTRADA
-
+   let nome = prompt(`informe seu nome`);
+   let idade = (`informe sua idade`);
+   let salario = Number(prompt(`informe seu salário`));
+   let Sexo = prompt(`informe seu sexo ('f' ou 'm')`).toLowerCase()
+   let estadoCivil = prompt(`informe seu estado civil ('s', 'c', 'v', 'd')`).toLowerCase()
+   
 
     //PROCESSAMENTO
-
-
+    while (nome.length < 3){
+         alert(`o nome deve conter mais de 3 caracteres`);
+         idade = (`informe sua idade`);
+    }
+    while (salario < 0) {
+       alert(`seu salario deve ser maior do que 0`);
+       salario = Number(prompt(`informe seu salário`));
+    }
+   while (idade > 0 && idade < 150 ) {
+     alert(`sua idade deve estar entre 0 e 150 `);
+     
+   }
+   while(sexo === "f" || sexo === "m") {
+        alert(`informe um sexo valido`);
+        sexo = prompt(`informe seu sexo ('f' ou 'm')`);
+   }
+   while (estadoCivil === "s" || estadoCivil === "c" || estadoCivil === "v" || estadoCivil === "d"){
+     alert(`informe um estado civil valido`);
+     estadoCivil = prompt(`informe seu estado civil ('s', 'c', 'v', 'd')`);
+   }
     //SAÍDA
 
 </script>

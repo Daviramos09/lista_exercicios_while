@@ -2,14 +2,23 @@
 <script>
     /*
     PROBLEMA: AUMENTO DA POPULAÇÃO
-    Supondo que a população de um país A seja da ordem de 80000 habitantes com uma taxa anual de crescimento de 3% e que a população de B seja 200000 habitantes com uma taxa de crescimento de 1.5%. Faça um programa que calcule e escreva o número de anos necessários para que a população do país A ultrapasse ou iguale a população do país B, mantidas as taxas de crescimento.
+    Supondo que a população de um país A seja da ordem de 80000 habitantes com uma taxa anual de crescimento de 3%
+     e que a população de B seja 200000 habitantes com uma taxa de crescimento de 1.5%.
+      Faça um programa que calcule e escreva o número de anos necessários para que a população do país A 
+      ultrapasse ou iguale a população do país B, mantidas as taxas de crescimento.
     */
 
     //ENTRADA
-
-
+    let  anos = 0
+    let populacaoA = 80000
+    let populacaoB = 200000
+    while (populacaoA <= populacaoB) {
+      anos++;
+      populacaoA = populacaoA + (populacaoA * 0.03);
+      populacaoB = populacaoB + (populacaoB * 0.015);
+    }
     //PROCESSAMENTO
-
+   document.write(`levou um total de ${anos} anos para o pais b atingir a população a ou ultrapassa-la`);
 
     //SAÍDA
 
