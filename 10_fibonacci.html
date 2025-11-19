@@ -5,11 +5,19 @@
     */
 
     //ENTRADA
-
-
+    let numerosS = Number(prompt(`informe quantos numeros da sequência fibonacci você quer`));
+    let contador = 0;
+    let valor = 1;
+    let valorAntigo = 0;
+    let resultado;
     //PROCESSAMENTO
-
+    while (numerosS != contador) {
+        contador++
+        resultado = valor + valorAntigo;
+        valorantigo = valor;
+        valor = resultado
+    }
 
     //SAÍDA
-    
+  alert(`o valor da sequencia na ${contador} o valor da execução é  ${valor}`);
 </script>

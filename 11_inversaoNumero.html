@@ -8,11 +8,16 @@
     */
 
     //ENTRADA
-
-
+let n = prompt(`Informe um número`);
+let ni = 0;
+let digito;
     //PROCESSAMENTO
-
+while (n != 0){
+digito = n % 10;
+ni = ni*10+digito;
+numero = Math.floor(n / 10);
+}
 
     //SAÍDA
-
+alert(`O seu número invertido fica ${ni}`);
 </script>
